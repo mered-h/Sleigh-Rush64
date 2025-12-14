@@ -1,14 +1,23 @@
 extends RigidBody3D
 
-@export var engine_force = 25000
+@export var engine_force = 30000
 @export var turn_torque = 5000
+@onready var ground_check: RayCast3D = $GroundCheck
+@onready var santa_on_a_sled: Node3D = $"../Santa on a sled"
+@onready var camera_pos: Marker3D = $CameraPos
+@onready var front_camera: Camera3D = $"../FrontCamera"
+
+var is_on_ground: bool = false
 
 func _physics_process(delta: float) -> void:
+	ground_check.force_raycast_update()
+	
+	is_on_ground = ground_check.is_colliding()
+	
 	var acceleration_dir = global_transform.basis.z
 	var torque_dir = global_transform.basis.y
 	var acceleration_force = acceleration_dir * engine_force
-	
-	if Input.is_action_pressed("accelerate"):
+	if Input.is_action_pressed("accelerate") and is_on_ground:
 		apply_central_force(acceleration_force)
 		
 	if Input.is_action_pressed("turn_left"):
@@ -19,3 +28,6 @@ func _physics_process(delta: float) -> void:
 
 	var vel = global_transform.basis.x.dot(linear_velocity) * 0.8
 	apply_central_force( -vel * global_transform.basis.x * mass)
+	
+	santa_on_a_sled.global_transform = lerp(santa_on_a_sled.global_transform, global_transform, 0.6)
+	front_camera.global_transform = lerp(front_camera.global_transform, camera_pos.global_transform, 0.6)
