@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bvbxdnw5ukllw"]
+
+[ext_resource type="Texture2D" uid="uid://0oyscmtf3dou" path="res://assets/santa/Santa on a sled_sled.png" id="1_xuvjq"]
+
+[resource]
+resource_name = "sled"
+shading_mode = 2
+specular_mode = 2
+disable_specular_occlusion = true
+albedo_texture = ExtResource("1_xuvjq")
+metallic_specular = 0.0
+disable_receive_shadows = true

@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bc70y35pkqcqo"
+uid="uid://b2cq5vuvpc41y"
 path="res://.godot/imported/Santa on a sled.glb-48328d6cb5e77fa49f755c50d073a7ab.scn"
 
 [deps]
@@ -34,7 +34,7 @@ animation/trimming=false
 animation/remove_immutable_tracks=true
 animation/import_rest_as_RESET=false
 import_script/path=""
-materials/extract=0
+materials/extract=2
 materials/extract_format=0
 materials/extract_path=""
 _subresources={}

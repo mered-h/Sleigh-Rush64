@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dentp7fgc5ty2"]
+
+[ext_resource type="Texture2D" uid="uid://c6ayq1g2gcejx" path="res://assets/santa/Santa on a sled_bag.png" id="1_peisj"]
+
+[resource]
+resource_name = "bag"
+shading_mode = 2
+disable_specular_occlusion = true
+albedo_texture = ExtResource("1_peisj")
+metallic_specular = 0.0
