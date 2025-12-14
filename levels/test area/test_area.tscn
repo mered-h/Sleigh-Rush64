@@ -20,7 +20,7 @@ environment = SubResource("Environment_u5m8k")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.43207008, -0.45092005, 0.78101647, 1.5512642e-08, 0.8660254, 0.49999997, -0.90184015, -0.21603504, 0.37418368, 0, 13.269123, 0)
-light_energy = 1.6
+light_energy = 0.5
 shadow_enabled = true
 
 [node name="Santa" parent="." instance=ExtResource("2_gqtoo")]

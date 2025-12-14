@@ -25,6 +25,10 @@ func _physics_process(delta: float) -> void:
 	
 	elif Input.is_action_pressed("turn_right"):
 		apply_torque(-torque_dir * turn_torque)
+	
+	if Input.is_action_just_pressed("jump") and is_on_ground:
+		apply_central_impulse(global_transform.basis.y * 15000)
+		
 
 	var vel = global_transform.basis.x.dot(linear_velocity) * 0.8
 	apply_central_force( -vel * global_transform.basis.x * mass)
