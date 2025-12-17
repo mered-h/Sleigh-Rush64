@@ -1,5 +1,10 @@
-[gd_scene format=3 uid="uid://b6svskvt1ovj8"]
+[gd_scene load_steps=2 format=3 uid="uid://b6svskvt1ovj8"]
+
+[ext_resource type="AudioStream" uid="uid://dtgakf5dthn14" path="res://assets/sfx/main_sfx_stream.tres" id="1_rlvqq"]
 
 [node name="MusicPlayer" type="Node3D"]
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_rlvqq")
+volume_db = -23.0
+autoplay = true

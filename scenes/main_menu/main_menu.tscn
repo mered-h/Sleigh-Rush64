@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://r235372w01ml"]
+[gd_scene load_steps=11 format=3 uid="uid://r235372w01ml"]
 
 [ext_resource type="Script" uid="uid://cxcvkd8nq1tby" path="res://scenes/main_menu/main_menu.gd" id="1_0ebjn"]
 [ext_resource type="Texture2D" uid="uid://cbxtlmjljs5ow" path="res://assets/128logo.png" id="1_fsom3"]
@@ -7,6 +7,123 @@
 [sub_resource type="Theme" id="Theme_uqeha"]
 default_font = ExtResource("3_ob46e")
 default_font_size = 22
+
+[sub_resource type="Animation" id="Animation_ob46e"]
+resource_name = "fade"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0.12156863), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_uqeha"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wem23"]
+_data = {
+&"RESET": SubResource("Animation_uqeha"),
+&"fade": SubResource("Animation_ob46e")
+}
+
+[sub_resource type="Animation" id="Animation_wem23"]
+resource_name = "idle"
+length = 1.57
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Control:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
+"points": PackedFloat32Array(-0.13962634, -0.25, 0, 0.25, 0, 0, -0.03333334, -0.023271058, 0, 0, 0.13962634, -0.03333334, -0.023271058, 0, 0, 0, -0.03333333, 0.023271056, 0, 0, -0.13962634, -0.033333343, 0.023271056, 0, 0),
+"times": PackedFloat32Array(0, 0.4, 0.8, 1.2, 1.6)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Control:scale:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(2, 2, 0, 2, 2),
+"points": PackedFloat32Array(1.13, 0, 0, 0.06666668, -0.021666668, 1, 0, 0, 0.06666668, 0.021666668, 1.13, -0.25, 0, 0.25, 0, 1, -0.06666666, 0.021666666, 0, 0, 1.13, -0.06666666, -0.021666666, 0, 0),
+"times": PackedFloat32Array(0, 0.40000004, 0.8000001, 1.2, 1.6)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Control:scale:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(2, 2, 0, 2, 2),
+"points": PackedFloat32Array(1.13, 0, 0, 0.06666668, -0.021666668, 1, 0, 0, 0.06666668, 0.021666668, 1.13, -0.25, 0, 0.25, 0, 1, -0.06666666, 0.021666666, 0, 0, 1.13, -0.06666666, -0.021666666, 0, 0),
+"times": PackedFloat32Array(0, 0.40000004, 0.8000001, 1.2, 1.6)
+}
+
+[sub_resource type="Animation" id="Animation_3ovsr"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Control:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(-0.13962634, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Control:scale:x")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1.13, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Control:scale:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1.13, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5seab"]
+_data = {
+&"RESET": SubResource("Animation_3ovsr"),
+&"idle": SubResource("Animation_wem23")
+}
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
@@ -24,21 +141,37 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.06674926, 0.10677125, 0.1952079, 0.65882355)
+color = Color(0.10579496, 5.7756904e-07, 0.56469387, 0.30980393)
+metadata/_edit_lock_ = true
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="Control" type="Control" parent="."]
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -128.0
-offset_right = 128.0
-offset_bottom = 144.0
-grow_horizontal = 2
-texture = ExtResource("1_fsom3")
-stretch_mode = 2
+anchors_preset = 0
+offset_left = 160.0
+offset_top = 83.94
+offset_right = 160.0
+offset_bottom = 83.94
+rotation = -0.13962634
+scale = Vector2(1.13, 1.13)
 
-[node name="Label" type="Label" parent="."]
+[node name="Logo" type="TextureRect" parent="Control"]
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -72.0
+offset_right = 128.0
+offset_bottom = 72.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_fsom3")
+stretch_mode = 4
+
+[node name="StartLabel" type="Label" parent="."]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -52,5 +185,18 @@ offset_bottom = -33.0
 grow_horizontal = 2
 grow_vertical = 0
 theme = SubResource("Theme_uqeha")
+theme_override_colors/font_color = Color(0.8571913, 0.6458854, 0.21252221, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 text = "Press SPACE to Start"
 horizontal_alignment = 1
+
+[node name="StartLabelAnimation" type="AnimationPlayer" parent="."]
+root_node = NodePath("../StartLabel")
+libraries = {
+&"": SubResource("AnimationLibrary_wem23")
+}
+
+[node name="LogoAnimation" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_5seab")
+}

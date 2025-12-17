@@ -3,6 +3,8 @@ extends Control
 func _ready() -> void:
 	GameTimer.running = false
 	GameTimer.reset()
+	$StartLabelAnimation.play("fade")
+	$LogoAnimation.play("idle")
 	pass # Replace with function body.
 
 func _input(event: InputEvent) -> void:
