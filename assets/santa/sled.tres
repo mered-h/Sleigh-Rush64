@@ -9,4 +9,5 @@ specular_mode = 2
 disable_specular_occlusion = true
 albedo_texture = ExtResource("1_xuvjq")
 metallic_specular = 0.0
+texture_filter = 0
 disable_receive_shadows = true

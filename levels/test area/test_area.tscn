@@ -1,7 +1,10 @@
-[gd_scene load_steps=6 format=3 uid="uid://codxbstqtatki"]
+[gd_scene load_steps=10 format=3 uid="uid://codxbstqtatki"]
 
+[ext_resource type="Script" uid="uid://cdyj8wesx0cru" path="res://levels/level.gd" id="1_5rnnk"]
 [ext_resource type="PackedScene" uid="uid://csa1qhrtu0b2b" path="res://scenes/santa/santa.tscn" id="2_gqtoo"]
 [ext_resource type="PackedScene" uid="uid://dnkalhmbuodnl" path="res://levels/test area/track.tscn" id="2_uuwdu"]
+[ext_resource type="Script" uid="uid://ckqp5rvp5514a" path="res://levels/time_counter_label.gd" id="3_uuwdu"]
+[ext_resource type="FontFile" uid="uid://buaf0vqbj0pl7" path="res://assets/fonts/ScienceGothic_Condensed-Light.ttf" id="4_2ksfn"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_2ksfn"]
 
@@ -12,8 +15,16 @@ sky_material = SubResource("ProceduralSkyMaterial_2ksfn")
 background_mode = 2
 sky = SubResource("Sky_aj3jd")
 fog_enabled = true
+fog_light_color = Color(0.44160378, 0.5670475, 0.6698639, 1)
+adjustment_enabled = true
+adjustment_saturation = 1.21
+
+[sub_resource type="Theme" id="Theme_aj3jd"]
+default_font = ExtResource("4_2ksfn")
+default_font_size = 28
 
 [node name="TestArea" type="Node3D"]
+script = ExtResource("1_5rnnk")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_u5m8k")
@@ -27,3 +38,20 @@ shadow_enabled = true
 transform = Transform3D(1.0331603e-07, 0, 1, 0, 1, 0, -1, 0, 1.0331603e-07, 10.437054, 5.266014, -0.18530273)
 
 [node name="Track" parent="." instance=ExtResource("2_uuwdu")]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Control"]
+layout_mode = 1
+offset_right = 27.0
+offset_bottom = 42.0
+theme = SubResource("Theme_aj3jd")
+text = "01"
+horizontal_alignment = 2
+script = ExtResource("3_uuwdu")
