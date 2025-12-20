@@ -1,17 +1,16 @@
 [gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dtc6wvamcq4of"]
 
-[ext_resource type="Texture2D" uid="uid://c2d567pqy5r0r" path="res://assets/tree_tree2.png" id="1_jhdpi"]
+[ext_resource type="Texture2D" uid="uid://0i6jmod02fso" path="res://assets/level_assets/trees_tree2.png" id="1_huj30"]
 
 [resource]
 resource_name = "tree2"
-transparency = 2
-alpha_scissor_threshold = 0.5
-alpha_antialiasing_mode = 0
+transparency = 4
 cull_mode = 2
 shading_mode = 2
 specular_mode = 2
 disable_specular_occlusion = true
-albedo_texture = ExtResource("1_jhdpi")
+albedo_texture = ExtResource("1_huj30")
+metallic_specular = 0.0
 texture_filter = 0
 texture_repeat = false
 disable_receive_shadows = true

@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bw8tbovfw80jv"]
+
+[ext_resource type="Texture2D" uid="uid://bfh38prcgbbsm" path="res://assets/level_assets/trees_tree1.png" id="1_n54ac"]
+
+[resource]
+resource_name = "tree1"
+transparency = 4
+cull_mode = 2
+shading_mode = 2
+specular_mode = 2
+disable_specular_occlusion = true
+albedo_texture = ExtResource("1_n54ac")
+metallic_specular = 0.0
+texture_filter = 0
+texture_repeat = false
+disable_receive_shadows = true

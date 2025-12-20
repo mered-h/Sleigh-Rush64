@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cvki664g3le03"]
+
+[ext_resource type="Texture2D" uid="uid://0gyqmx553e5p" path="res://assets/level_assets/chiminey_128brick.jpg" id="1_578rk"]
+
+[resource]
+resource_name = "brick"
+cull_mode = 2
+shading_mode = 2
+specular_mode = 2
+albedo_texture = ExtResource("1_578rk")
+metallic_specular = 0.0
+texture_filter = 0

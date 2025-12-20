@@ -1,9 +1,9 @@
 [gd_scene load_steps=31 format=4 uid="uid://dnkalhmbuodnl"]
 
-[ext_resource type="Material" uid="uid://b54opa0f01ooj" path="res://assets/santa/floor.tres" id="1_iglk7"]
+[ext_resource type="Material" uid="uid://b54opa0f01ooj" path="res://assets/level_assets/floor.tres" id="1_iglk7"]
 [ext_resource type="PackedScene" uid="uid://drl7yci1gqf75" path="res://scenes/change_camera/change_camera.tscn" id="2_4k744"]
 [ext_resource type="PackedScene" uid="uid://tk52r6vtrhil" path="res://scenes/next_level_trigger/next_level.tscn" id="2_5og3m"]
-[ext_resource type="PackedScene" uid="uid://pcp35h5rx3cu" path="res://assets/tree.glb" id="3_sancp"]
+[ext_resource type="PackedScene" uid="uid://pcp35h5rx3cu" path="res://assets/level_assets/tree.glb" id="3_sancp"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x4n6e"]
 
