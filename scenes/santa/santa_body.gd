@@ -37,9 +37,9 @@ func _physics_process(delta: float) -> void:
 	#if Input.is_action_just_pressed("jump") and is_on_ground:
 		#apply_central_impulse(global_transform.basis.y * 15000)
 	
-	if is_on_ground:
-		var vel = global_transform.basis.x.dot(linear_velocity) * 0.3
-		apply_central_force( -vel * global_transform.basis.x * mass)
+	#if is_on_ground:
+	var vel = global_transform.basis.x.dot(linear_velocity) * 0.3
+	apply_central_force( -vel * global_transform.basis.x * mass)
 	
 	santa_on_a_sled.global_transform = lerp(santa_on_a_sled.global_transform, global_transform, 0.6)
 	front_camera.global_transform = lerp(front_camera.global_transform, camera_pos.global_transform, 0.6)

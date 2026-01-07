@@ -8,7 +8,11 @@ var level_list = [
 	"res://levels/level_scenes/level_1.tscn",
 	"res://levels/level_scenes/level_2.tscn",
 	"res://levels/level_scenes/level_3.tscn",
-	"res://levels/level_scenes/level_4.tscn"
+	"res://levels/level_scenes/level_4.tscn",
+	"res://levels/level_scenes/level_5.tscn",
+	"res://levels/level_scenes/level_6.tscn",
+	"res://levels/level_scenes/level_7.tscn",
+	"res://levels/level_scenes/level_8.tscn"
 ]
 
 func next_level():

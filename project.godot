@@ -10,10 +10,13 @@ config_version=5
 
 [application]
 
-config/name="Godot Wild Jam-88 Entry"
+config/name="Sleigh Rush 64"
 run/main_scene="uid://r235372w01ml"
 config/features=PackedStringArray("4.5", "GL Compatibility")
+boot_splash/use_filter=false
+boot_splash/image="uid://dce8w1ve5kqqa"
 config/icon="res://icon.svg"
+boot_splash/minimum_display_time=3000
 
 [autoload]
 
@@ -25,6 +28,7 @@ MusicPlayer="*res://scenes/music_player/MusicPlayer.tscn"
 
 window/size/viewport_width=320
 window/size/viewport_height=240
+window/size/mode=2
 window/stretch/mode="viewport"
 
 [global_group]
@@ -66,6 +70,7 @@ start={
 reset={
 "deadzone": 0.2,
 "events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":82,"key_label":0,"unicode":114,"location":0,"echo":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":32,"key_label":0,"unicode":32,"location":0,"echo":false,"script":null)
 ]
 }
 
@@ -80,6 +85,7 @@ jolt_physics_3d/simulation/velocity_steps=15
 textures/canvas_textures/default_texture_filter=0
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
 textures/decals/filter=0
 textures/light_projectors/filter=0
 environment/volumetric_fog/use_filter=0
